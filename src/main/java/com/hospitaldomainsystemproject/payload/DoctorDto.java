@@ -22,6 +22,6 @@ public class DoctorDto {
     @NotBlank(message = "Specialization is required")
     private String specialization;
 
-    @NotNull(message = "Phone is required")
-    private String phone;
+    @NotNull(message = "experience is required")
+    private String experience;
 }

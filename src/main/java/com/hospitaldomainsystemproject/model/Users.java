@@ -20,6 +20,7 @@ public class Users {
     private int id;
     private String name;
     private String email;
+    private long contact_number;
     private String password;
 
     @Enumerated(EnumType.STRING)
