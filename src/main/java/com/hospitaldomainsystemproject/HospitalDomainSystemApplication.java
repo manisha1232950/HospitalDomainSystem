@@ -8,6 +8,7 @@ public class HospitalDomainSystemApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(HospitalDomainSystemApplication.class, args);
+
 	}
 
 }

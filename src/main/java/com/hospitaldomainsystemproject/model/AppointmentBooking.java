@@ -6,21 +6,28 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-import java.util.Date;
+import java.time.LocalDate;
+
 
 @Entity
-@Table(name="appointments")
+@Table(name="appointment")
 @Getter
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-public class Appointments {
+public class AppointmentBooking {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
+
+    /*@ManyToOne
+    @JoinColumn(name="patient_id")*/
     private int patient_id;
+
+   /* @ManyToOne
+    @JoinColumn(name = "doctor_id")*/
     private int doctor_id;
-    private Date date;
-    private String status;
+    private LocalDate date;
+    private String status;  // BOOKED, CANCELLED
 }

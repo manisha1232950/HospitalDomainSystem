@@ -18,6 +18,9 @@ public class PatientDto {
     private int age;
     @NotBlank(message= "gender is required")
     private String gender;
+
+    private String address;
+
     @NotBlank(message= "phone is required")
     private String phone;
 

@@ -13,14 +13,14 @@ import lombok.Setter;
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
-public class Users {
+public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
     private String name;
     private String email;
-    private long contact_number;
+    private Long contactNumber;
     private String password;
 
     @Enumerated(EnumType.STRING)

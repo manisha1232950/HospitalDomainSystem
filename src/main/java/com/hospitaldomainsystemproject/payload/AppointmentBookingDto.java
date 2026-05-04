@@ -4,12 +4,13 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-import java.util.Date;
+import java.time.LocalDate;
+
 
 @Getter
 @Setter
 @NoArgsConstructor
-public class AppointmentsDto {
+public class AppointmentBookingDto {
 
     private int id;
 
@@ -23,7 +24,7 @@ public class AppointmentsDto {
 
     @NotNull(message = "Date required")
     @FutureOrPresent(message = "Appointment date must be today or future")
-    private Date date;
+    private LocalDate date;
 
     @NotNull(message = "Status required")
     private String status; // or use Enum
